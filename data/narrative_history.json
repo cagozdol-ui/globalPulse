@@ -1243,5 +1243,18 @@
     ],
     "narrative": "Reel faiz sıkışması rejimi dördüncü haftasını devam ettiriyor. 10 yıllık reel faiz 2.73% ile 2 yılın tepesine yakın (93.7 persentil) konumlanmış ve son 60 günde 30 bp birikmiş artış gösteriyor. Bu seviyelerde, uzun vadeli borçlanma maliyetlerinin kalıcılığı varlık değerlemeleri üzerindeki baskıyı sürdürüyor; özellikle EM portföylerinde yeniden fiyatlandırma baskısı gözüküyor.\n\nDün en belirgin değişim getiri eğrisinde ortaya çıktı. 2s10s eğrisi 22.0 bp ile tarihsel 20 işgünü içinde en düşük seviyelere inmiş (1.7 persentil), son gün -10.0 bp sıklaşmış. Bu, kısa vadeli risklere karşı uzun vadeli koruma talebinin ılımlı başladığını ve borsanın daha duyarlı hareket ettiğini isaret ediyor. Diğer yandan Türkiye relatif performansı -5.1 ile uyarı bölgesinde kalmaya devam ediyor; bu, EM dış akımlarının sistematik niteliğini gösteriyor.\n\nVIX 23.81'de uyarı seviyesinde (88.1 persentil) tutunmuş ve high yield spread 368 bp'de stres altında değil ama yüksekliğini koruyor. Kredi piyasasında henüz genel bir çöküş yoksa da, 60 işgünde 5.7 oranında değerlenen dolar (DXY cinsinden), EM borçlanmasını ve geri dönüş tercihlerini ağırlaştırmaya devam ediyor.\n\nİzlenecek tetikleyici: Curve'ın daha ileri sıklaşması (2s10s'in 20 bp altına düşmesi) veya VIX'in 25'in üzerinde kalıcılaşması, kredi piyasasında daha yaygın spread genişlemesinin sinali olabilir. Turkey CDS'nin veri eksikliği giderilebilirse, Türkiye'ye özgü risk primlerindeki hızlı değişim tespiti kolaylaşacak.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-01",
+    "regime_id": "real_rate_squeeze",
+    "regime_label": "Reel faiz sikismasi",
+    "highlight_ids": [
+      "curve_2s10s",
+      "tr_rel_5d",
+      "real_10y",
+      "bist_usd"
+    ],
+    "narrative": "Reel faiz sıkışması rejimi dördüncü haftasını tamamlayarak devam ediyor ve güncel bulgular kriz dinamiklerinin derinleştiğini işaret ediyor. 10 yıllık reel faiz 2.78% ile 95.0 persentilde, son 60 günde 35 bp birikmiş artış göstererek 2 yılın tepesinde sabitlenmiş durumda. Uzun vadeli borçlanma maliyetlerinin bu kadar yüksek ve dirençli seviyeleri, risk varlıklarının, özellikle gelişen piyasaların değerlemesine ciddi baskı oluşturmaya devam ediyor.\n\nÖnceki güne kıyasla en dikkate değer değişim, eğrinin çıkılık yapısında ortaya çıkmıştır. 2-10 yıl eğrisi 19 bp'ye düşmüş (20 iş günü öncesine göre -15.0 bp); bu, kısa uçtaki yapısal katılık ve uzun uçtaki reel faiz baskısının kombinasyonunun tepe noktasını işaret ediyor. Aynı zamanda Türkiye'nin göreli performansı -7.24 ile yeni stres alanına girmiş (4.1 persentil) ve son 20 iş günde -8.0 bp kötüleşmiştir. Bu iki gösterge birlikte, gelişen piyasa fonlarının Türkiye pozisyonlarından hızlı çıkışını önümüzdeki seansların tetikleyicisi olabilir.\n\nDolar şoku (60 iş günde 6.0% yükseliş) ve VIX'in warning seviyesinde kalması (21.96, persentil 84.1) EM sermaye akımlarının tersine döndüğünü güçlendiriyor. High yield spread 360 bp'de normal aralıkta kalsa da, kredi piyasasının henüz tepki vermemiş olması bu gerilimin gecikmeli bir şok almaya hazır olduğunu gösteriyor.\n\nİzlenecek ilk tetikleyici: Türkiye relatif performansının daha da kötüleşmesi veya bist_usd'nin (şu an 215.27, 11 gündür listede) persentil 0.4'ten çıkması; ikinci olarak, high yield spread'in yukarı yönlü bir hareket yapıp 370 bp'yi aşması, reel faiz sıkışmasının kredi piyasasına sızması anlamına gelecektir.",
+    "generated_by": "llm"
   }
 ]
