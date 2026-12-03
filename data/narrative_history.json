@@ -1256,5 +1256,18 @@
     ],
     "narrative": "Reel faiz sıkışması rejimi dördüncü haftasını tamamlayarak devam ediyor ve güncel bulgular kriz dinamiklerinin derinleştiğini işaret ediyor. 10 yıllık reel faiz 2.78% ile 95.0 persentilde, son 60 günde 35 bp birikmiş artış göstererek 2 yılın tepesinde sabitlenmiş durumda. Uzun vadeli borçlanma maliyetlerinin bu kadar yüksek ve dirençli seviyeleri, risk varlıklarının, özellikle gelişen piyasaların değerlemesine ciddi baskı oluşturmaya devam ediyor.\n\nÖnceki güne kıyasla en dikkate değer değişim, eğrinin çıkılık yapısında ortaya çıkmıştır. 2-10 yıl eğrisi 19 bp'ye düşmüş (20 iş günü öncesine göre -15.0 bp); bu, kısa uçtaki yapısal katılık ve uzun uçtaki reel faiz baskısının kombinasyonunun tepe noktasını işaret ediyor. Aynı zamanda Türkiye'nin göreli performansı -7.24 ile yeni stres alanına girmiş (4.1 persentil) ve son 20 iş günde -8.0 bp kötüleşmiştir. Bu iki gösterge birlikte, gelişen piyasa fonlarının Türkiye pozisyonlarından hızlı çıkışını önümüzdeki seansların tetikleyicisi olabilir.\n\nDolar şoku (60 iş günde 6.0% yükseliş) ve VIX'in warning seviyesinde kalması (21.96, persentil 84.1) EM sermaye akımlarının tersine döndüğünü güçlendiriyor. High yield spread 360 bp'de normal aralıkta kalsa da, kredi piyasasının henüz tepki vermemiş olması bu gerilimin gecikmeli bir şok almaya hazır olduğunu gösteriyor.\n\nİzlenecek ilk tetikleyici: Türkiye relatif performansının daha da kötüleşmesi veya bist_usd'nin (şu an 215.27, 11 gündür listede) persentil 0.4'ten çıkması; ikinci olarak, high yield spread'in yukarı yönlü bir hareket yapıp 370 bp'yi aşması, reel faiz sıkışmasının kredi piyasasına sızması anlamına gelecektir.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-03",
+    "regime_id": "real_rate_squeeze",
+    "regime_label": "Reel faiz sikismasi",
+    "highlight_ids": [
+      "ust_2y",
+      "real_10y",
+      "bist_usd",
+      "curve_2s10s"
+    ],
+    "narrative": "Reel faiz sıkışması rejimi beşinci haftasında devam ediyor ve tetikleyici gostergelerde yeni baskılar gözüküyor. 10 yıllik reel faiz 2.88% ile 2 yılın en yüksek seviyeleri olan 97.7 persentile tırmandı; son 60 günde birikmiş 33 bp artış, uzun vadeli borçlanma maliyetlerinin kalıcı olarak yükseldiğini gösteriyor. Bununla birlikte, yüksek faizli tahvil spreadi (HY OAS) 351 bp seviyesinde tutunuş sağlayarak krediden henüz belirgin zararlanma işareti vermemiş; bu durum, piyasanın reel faiz baskısını fiyatlamaya devam ettiğini ama kredi olayı tetiklemesini henüz görmediğini ifade ediyor.\n\nYeni tehdit üst kurudan geliyor: 2 yıllık faiz 4.84% ile 98.5 persentile ulaştı ve son 20 iş günü içinde 38 bp sıçradı. Bu hareket, kısa uçta sıkışmanın derinleştiğini ve borçlanma eğrisinin düzleşme trendi (-16 bp son 20 günde) altında gerilediğini işaret ediyor. Aynı anda Türkiye relatif performansı -3.32 ile 20.9 persentilde uyarı bölgesinde; dolar şoku (DXY 60 iş günde 6.0% yükseldi) EM portföylerinden çekiliş dinamiğini hızlandırıyor.\n\nReel faiz sıkışması Türkiye'ye, dolar güçlenişinin EM dış akımlarını tetiklemesi ve getiri taşıma işlemlerinin tersine çevrilmesi üzerinden sızıyor. BIST USD bazında -3.6% 20 günlük düşüşe maruz kalırken, yerel faiz baskısı ve dış sermaye çekilişi eşanlı olarak hareket ediyor; bu ikili basınç, Türkiye risk primini yükseltme potansiyeli taşıyor.\n\nİzlenecek kritik tetikleyici: HY OAS'ın 351 bp'den yukarı kırması ve reel 10 yılık faizin 2.90% üzerinde tutunması halinde, kredi bozulması ve EM dış akımlarının hızlanması olabilir. Aynı şekilde, dolar momentumunun (DXY 60 günlük 6.0%) devam etmesi ve Türkiye CDS verilerinin (şu an eksik) yeniden raportlandığında alarm seviyeleri göstermesi, yerel risk priminin ani yükselmesine yol açabilir.",
+    "generated_by": "llm"
   }
 ]
