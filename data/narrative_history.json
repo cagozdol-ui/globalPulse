@@ -1298,5 +1298,18 @@
     ],
     "narrative": "Reel faiz sıkışması rejimi altıncı haftasında devam ediyor ve tetikleyici gostergelerde derinleşme işaretleri görülüyor. 10 yıllik reel faiz 2.95% ile tam 2 yılın zirvesinde (100.0 persentil), son 60 günde birikmiş 35 bp artış gözleniyor. Bu seviye, uzun vadeli borçlanma maliyetlerinin yapısal olarak yükseldiğini ve geri dönüş beklentisinin zayıfladığını isaret ediyor. Aynı zamanda 10 yıllik nominal faiz 5.08% ile persentil 95.0'a tırmandı ve 20 iş günü içinde 20 bp yükseldi; bu yeni gelişme, enflasyon beklentileri ile reel faiz endişelerinin birlikte hareket ettiğini gösteriyor.\n\nİleri 5 yıl 5 yıl enflasyon beklentisi 2.1% ile tarihsel alt uçta kalırken (persentil 4.0), son 20 iş günde 9.0 bp düştü. Bu paradoks, merkez bankası güvenilirliğine duyulan itiyat ile reel faiz baskısı arasında keskin bir gerilim yaratıyor. Dolar endeksi 60 iş günde 5.2% yükselirken, dünyadaki reel faiz seviyelerinin yeniden fiyatlanması devam ediyor ve bu ortam, gelişen piyasalara sermaye çıkışı baskısı oluşturuyor.\n\nTürkiye'ye yansıma çarpıcı: BIST/USD son 20 iş günde yüzde 10.3 geriledi ve 2 yılın tabanında (0.2 persentil) sabitlendi. Bu periyottaki reel faiz artışı ve dolar güçlenmesi, Türk hisse senetlerine karşı doğrudan rüzgar oluşturuyor. High yield spread (355 bp) henüz uyarı vermese de, tahvil verim eğrisi (2s10s = 22 bp) son 5 günde persentil 2.5'e çöktü, uzun vadeli borçlanma algısının bozulmaya başladığını işaret ediyor.\n\nIzlenecek tetikleyici: Reel 10 yılık faiz 3.0% üzerini tutarsa veya HY OAS 365 bp'yi aşarsa, kredi tarafının da bozulması riski artacaktır. Türkiye tahvil piyasasından gelen baskılar (ust_10y, ust_2y yükselişi) ve vadeli eğrinin sıkışması, yerel para gücü ve dış finansman maliyetleri üzerindeki entegre etkiye dikkat çekmektedir.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-08",
+    "regime_id": "real_rate_squeeze",
+    "regime_label": "Reel faiz sikismasi",
+    "highlight_ids": [
+      "bist_usd",
+      "real_10y",
+      "curve_2s10s",
+      "ust_2y"
+    ],
+    "narrative": "Reel faiz sıkışması rejimi altıncı haftasında istikrarlı şekilde devam ediyor. 10 yıllik reel faiz 97.7 persentile oturmuş durumda ve son 60 günde 28 bp birikmiş artış gösteriyor; bu, uzun vadeli borçlanma maliyetlerinin yapısal olarak yükselişte olduğunu işaret ediyor. Dünün verileriyle karşılaştırıldığında rejimde değişim olmamış, ancak VIX'in 23.26'da 2 yılın 86.2 persentilinde yer alması global risk algısının da yükselmekte olduğunu gösteriyor.\n\nDolar şoku hızlanmış durumda: DXY 60 iş gününde 5.2% değerlenmiş. Bu hareket, Türkiye dış finansman koşullarında baskı oluşturuyor ve reel faiz sıkışmasını derinleştiriyor. BIST'in USD bazında 20 iş gününde -10.0% kaybını ve 0.2 persentile inmesini dolar güçlenmesi isabet ediyor; bu, sermaye çıkış baskısını ve döviz talebini artırıyor. Nominal faiz oranları (2 yıl 4.79% / 96.0 persentil) devam ettiği şekilde yüksek tutunuyor.\n\nKredi piyasaları (HY OAS 355 bp, IG OAS 94 bp) henüz kitle hasarı göstermemiş, ancak bu durumun bir zaafiyeti var. Eğer dolar şoku devam ederse ve reel faiz ters çevrilme işareti vermezse, ikincil yelpazede kredi spreadi genişlemesi tetiklenebilir. Türkiye açısından izlenecek kritik tetikleyici: TR reel faiz seviyesinin düşüşe geçmesi (hali hazırda yok) ve dolar endeksinde stabilizasyon. Bunlar olmadıkça, EM tahvil ve hisse senedi tarafındaki çekimi dengeleyecek faktor eksik kalacaktır.",
+    "generated_by": "llm"
   }
 ]
