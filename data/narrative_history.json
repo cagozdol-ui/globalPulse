@@ -1311,5 +1311,18 @@
     ],
     "narrative": "Reel faiz sıkışması rejimi altıncı haftasında istikrarlı şekilde devam ediyor. 10 yıllik reel faiz 97.7 persentile oturmuş durumda ve son 60 günde 28 bp birikmiş artış gösteriyor; bu, uzun vadeli borçlanma maliyetlerinin yapısal olarak yükselişte olduğunu işaret ediyor. Dünün verileriyle karşılaştırıldığında rejimde değişim olmamış, ancak VIX'in 23.26'da 2 yılın 86.2 persentilinde yer alması global risk algısının da yükselmekte olduğunu gösteriyor.\n\nDolar şoku hızlanmış durumda: DXY 60 iş gününde 5.2% değerlenmiş. Bu hareket, Türkiye dış finansman koşullarında baskı oluşturuyor ve reel faiz sıkışmasını derinleştiriyor. BIST'in USD bazında 20 iş gününde -10.0% kaybını ve 0.2 persentile inmesini dolar güçlenmesi isabet ediyor; bu, sermaye çıkış baskısını ve döviz talebini artırıyor. Nominal faiz oranları (2 yıl 4.79% / 96.0 persentil) devam ettiği şekilde yüksek tutunuyor.\n\nKredi piyasaları (HY OAS 355 bp, IG OAS 94 bp) henüz kitle hasarı göstermemiş, ancak bu durumun bir zaafiyeti var. Eğer dolar şoku devam ederse ve reel faiz ters çevrilme işareti vermezse, ikincil yelpazede kredi spreadi genişlemesi tetiklenebilir. Türkiye açısından izlenecek kritik tetikleyici: TR reel faiz seviyesinin düşüşe geçmesi (hali hazırda yok) ve dolar endeksinde stabilizasyon. Bunlar olmadıkça, EM tahvil ve hisse senedi tarafındaki çekimi dengeleyecek faktor eksik kalacaktır.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-09",
+    "regime_id": "real_rate_squeeze",
+    "regime_label": "Reel faiz sikismasi",
+    "highlight_ids": [
+      "bist_usd",
+      "real_10y",
+      "curve_2s10s",
+      "ust_2y"
+    ],
+    "narrative": "Reel faiz sıkışması rejimi altıncı haftasında istikrarlı şekilde devam ediyor. 10 yıllik reel faiz 97.3 persentilde sabitlenmiş durumda; son 60 günde birikmiş 21 bp artış, önceki günlere kıyasla yavaşlama gösteriyor ancak yapısal yükseliş trendi korunuyor. Bu seviye, uzun vadeli borçlanma maliyetlerinin yüksek seviyelerde kalıcılığını işaret ediyor ve yatırımcıları reel getiri baskısı altında tutuyor.\n\nÖnceki günlere göre değişim sınırlı kalmıştır. VIX'in 21.83'te 83.4 persentile ulaşması yenidir ve küresel risk iştahının hafiflemesine işaret etmekle birlikte, tahvil volatilite göstergesi MOVE normal seviyelerde kalmıştır. BIST/USD ve 10 yılık reel faiz altı günden beri listededir; eğri kısalması (2s10s = 22.0 bp, persentil 2.9) ise yedi gündür sürmektedir.\n\nTürkiye açısından kanal net şekilde oluşmuştur. Reel faiz sıkışması ortamında 10 yılık nominal faizlerin yüksek kalması, lira tahvil yatırımcılarının reel getiri talebini zora sokmakta; bunu telafi etme çabasının karşı tarafında ise lira düşüşü (BIST/USD'de 20 işlem günde -8.9%) yer almaktadır. Bu iki kuvvetin etkileşimi, Türkiye'ye gelen EM sermaye akışını baskılamakta ve valuasyon bozulmaktadır.\n\nİzlenecek tetikleyici: Reel 10 yılık faizin 100.0 persentile çıkması (daha da yukarıya gitmesi) veya tersine 90 persentil altına inmesi rejimi değiştirebilir. Kısa vadeli, VIX'in 83+ persentil seviyesinde kalıp kalmaması ve HY OAS'ın (şu anki 360 bp) kredi açılması yönünde kımıldayıp kımıldamaması kritik gözlem noktasıdır.",
+    "generated_by": "llm"
   }
 ]
