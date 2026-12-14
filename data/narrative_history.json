@@ -1351,5 +1351,19 @@
     ],
     "narrative": "Reel faiz sıkışması rejimi sekizinci haftasında istikrarlı şekilde devam ediyor. 10 yıllik reel faiz 94.6 persentilde kalırken, son 60 günde birikmiş 13 bp artış, önceki günlere kıyasla hızlanma olmadığını gösteriyor. Ancak yeni olarak yüksek getirili borçlanma marjları (HY OAS) 96.6 persentile tırmandı ve 20 iş günü içinde 53 bp genişledi; bu, kredi piyasasında henüz kitle paniklemesine ulaşmamış olsa da baskı biriktiğini işaret ediyor.\n\nVolatilite göstergeleri heterojendarır. VIX 93.4 persentilde yer alarak finansal kaygı mevcut iken, tahvil volatilitesi (MOVE) normaldir. Bu uyumsuzluk, hisse senedi ve sabit getirili piyasalardaki dengesizliğin işaret sayılabilir. Aynı zamanda dolar, 60 iş günde 5.3% yükselişle EM piyasalarından para çıkışı basıncı oluşturuyor; Türkiye için bu, cari hesap kanalından borç geri ödeme zorlluğu ve kurla bağlantılı borç yükü artışı anlamına gelir.\n\nBIST dolar kuru 18 gündür persentil tabanında (0.6) sıkışmış durumda ve 20 iş günde %10.1 zayıfladı; bu, hem yerli varlık talebinin baskıda olduğunu hem de dolar akışının güçlü olduğunu gösteriyor. 2s10s eğrisi ise 9 gündür persentil tabanında kalmaya devam ediyor; bu, uzun vadeli büyüme beklentilerinin bastırılmış olmasını yansıtıyor.\n\nIzlenecek tetikleyici: HY OAS'ın spreadin genlişlemesi (383 bp gibi seviye) kredi döngüsünün kırılma noktası olabilir. Türkiye için ise dolar hızlanması ve BIST kuru zayıflığı devam etmesi halinde yabancı yatırımcı çıkışı hızlanabilir; bu durumda TL tahvil getirileri yükselerek reel faiz sıkışmasının kredi tarafına da sıçraması riski var.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-14",
+    "regime_id": "real_rate_squeeze",
+    "regime_label": "Reel faiz sikismasi",
+    "highlight_ids": [
+      "hy_oas",
+      "fwd_5y5y",
+      "usdjpy",
+      "curve_2s10s",
+      "bist_usd"
+    ],
+    "narrative": "Reel faiz sıkışması rejimi dokuzuncu haftasında devam ediyor ve önceki güne kıyasla esas değişim reel faiz seviyesinde hafif gerileme göstermesidir: 10 yıllik reel faiz persentili 94.0'a düştü (dünkü 94.6'dan), ancak son 60 günde birikmiş 17 bp artış trendini korumaktadır. Bu seviye uzun vadeli borçlanma maliyetlerinin kalıcı yüksekliğini işaret etmeye devam etmektedir. Dolar şoku (dxy'de 60 iş gününde 5.5% yükseliş) ve USD/JPY'nin 95.4 persentile tırmanması global risk ortamında güç kaymasını göstermektedir.\n\nYeni gelişme olarak HY OAS 380 bp seviyesinde 97.2 persentile yerleşmiştir ve son 20 iş gününde 46 bp genişlemiştir; bu, kredi piyasasındaki gerilemenin hızlanmasını işaret etmektedir. Paralel olarak 5y5y forward enflasyon beklentisi 2.09 persentile (3.1 persentil) gerilemiştir, 20 iş gününde 6 bp düşüş göstermiştir—bu da uzun vadeli büyüme ve fiyatlandırma beklentilerinin zayıfladığını göstermektedir. VIX ise 23.25'te uyarı seviyesinde (85.8 persentil) sabit kalmıştır.\n\nTürkiye açısından BIST-USD'nin 19 gündür persentil 0.6'da (20 iş gününde -10.6%) ekstrem zayıflığı, dolar şokuyla eşzamanlı olarak sera faiz baskısının yerel varlıkları adeta ek bir çekiş altında tuttuğunu göstermektedir. Türk kredi tarafında henüz kitle paniği gözlenmese de, EM sermaye akışlarındaki baskı (reel faiz 93.98 persentilde hala üst bölgede) yerel piyasaya geçiş kanalı açıktır.\n\nİzlenecek tetikleyici: HY OAS'ın 400 bp'yi aşması veya Türkiye'ye özgü kredi göstergelerindeki (CDS verisi eksikliği giderildiğinde) ani genişleme, reel faiz sıkışmasının kredi tarafına dönüşmesinin habercisi olabilir.",
+    "generated_by": "llm"
   }
 ]
