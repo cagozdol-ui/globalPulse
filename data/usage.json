@@ -944,6 +944,15 @@
       "output_tokens": 716,
       "cost_usd": 0.005561,
       "priced": true
+    },
+    {
+      "timestamp": "2026-12-16T00:39:10Z",
+      "as_of": "2026-12-16",
+      "model": "claude-haiku-4-5",
+      "input_tokens": 1888,
+      "output_tokens": 819,
+      "cost_usd": 0.005983,
+      "priced": true
     }
   ]
 }
