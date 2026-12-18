@@ -1393,5 +1393,18 @@
     ],
     "narrative": "Piyasa, üç gündür Notr rejimde istikrarlı seyrediyor. Reel faiz sıkışması döneminin ardından 10 yılık reel faiz 2.77'de stress seviyesini korumasına rağmen, persentil konumu düşüş göstermeye devam ediyor ve bu yumuşama sinyalinin sürdürülmesi rejimi tutarlı kılıyor. Dünü ve bugünü ayıran temel değişim, yüksek getirili borç marjlarının (IG OAS) son iki gündür listenin başına çıkması ve 9 baz puan genişlemesidir; bu, credit piyasasında tekrar kırılganlık belirtileri taşıyor.\n\nMarj genişlemesi öncü bir uyarı olarak değerlendirilebilir. İG OAS'ın persentil 95.2'ye tırmanması, henüz rejimi değiştirmese de yüksek getirili segmentin stress seviyeleri yaklaştığını gösteriyor. Aynı anda HY OAS (391 bp, persentil 97.2) dört gündür listede kalarak kalıcı genişlik gösterirken, curve_2s10s (17 bp, persentil 1.0) on iki gündür ezilmiş kalmaya devam ediyor—bu yapı, uzun vadeli borçlanma maliyetlerinin yüksekliği ile kısa vadedeki sıkılığın uzun bir süredir çakışık olduğunu işaret ediyor.\n\nTürk varlıkları tarafında BIST/USD kuru (212.81, persentil 2.1) üç haftan üzerinden yükseliş trendi korumuş ve Dolar/Yen (161.92, persentil 96.0) risk senaryolarında güçlenmeye devam ediyor. CDS verisi eksikliği nedeniyle Türkiye'ye özgü risk primiXi doğrudan ölçülemese de, marj genişlemesi ve kur zayıflığı birlikte global risk ortamında Türk borçlanma maliyetlerinin baskı altında kalabileceğini işaret ediyor.\n\nİzlenecek tetikleyici: marj serileri (özellikle IG OAS) persentil 97'yi aşarsa credit stress rejimi tetiklenebilir. Aynı anda reel faiz persentilinin yeniden yükselişe geçmesi veya CDS verisinin gelmesiyle Türkiye riski doğrudan görülebilir hale gelir.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-18",
+    "regime_id": "neutral",
+    "regime_label": "Notr",
+    "highlight_ids": [
+      "curve_2s10s",
+      "bist_usd",
+      "hy_oas",
+      "ig_oas"
+    ],
+    "narrative": "Notr rejim üçüncü günü istikrarlı seyrediyor. Piyasa, reel faiz sıkışması döneminin ardından yumuşama göstermesine rağmen, 10 yıllik reel faiz 2.81'de stress seviyesini korumaya devam ediyor; persentil konumu (94.6) ise kalıcı yüksekliği işaret ediyor. Marjlardaki kısmi stabilizasyon ve beklentilerin iyileşmesi rejimi tutarlı kılıyor, ancak altında stres faktörleri hala aktif durumda.\n\nDün ile bugün arasında rejimsel değişim olmasa da, piyasanın alt katmanında baskı arttığına dair sinyaller beliriyor. MOVE endeksi normal seviyelerde kalmışsa da, VIX 23.77'de warning seviyesine ulaştı (2 yılık persentil 87.6) ve dolar şoku hızlanıyor: dxy son 60 iş günde %5.1 yükseldi. İG OAS ve HY OAS spread'leri devamlı olarak persentil ucunda kalıyor; IG OAS 103 bp'de 95.2 persentilinde, HY OAS 389 bp'de 97.0 persentilinde seyrediyor.\n\nBIST/USD 213.27'de kura karşı ciddi baskı yaşıyor (22 gündür persentil 2.5'te); bu Türk varlıklarında dolar baskısının kesintisiz olduğunu gösteriyor. Dolar şoku ve spread yoğunlaşması, Türkiye'ye özgü risk priminin (CDS veri olmadığı için görülemese de) yüksek kaldığını dolaylı olarak işaret ediyor. Reel faiz kalıcı yüksekliği ve dolar dinamiğinin çakışması, borçlanma maliyetleri ve cari denge açısından izlenecek ana tehdit.\n\nİzlenecek tetikleyici: VIX'in warning seviyesini kıran davranışı, 2s10s eğrisinin (19.0 bp, persentil 1.7) invert kalıp kalmaması, ve BIST/USD'nin bu baskıyı hafifletip hafifletmeyeceği.",
+    "generated_by": "llm"
   }
 ]
