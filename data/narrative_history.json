@@ -1406,5 +1406,18 @@
     ],
     "narrative": "Notr rejim üçüncü günü istikrarlı seyrediyor. Piyasa, reel faiz sıkışması döneminin ardından yumuşama göstermesine rağmen, 10 yıllik reel faiz 2.81'de stress seviyesini korumaya devam ediyor; persentil konumu (94.6) ise kalıcı yüksekliği işaret ediyor. Marjlardaki kısmi stabilizasyon ve beklentilerin iyileşmesi rejimi tutarlı kılıyor, ancak altında stres faktörleri hala aktif durumda.\n\nDün ile bugün arasında rejimsel değişim olmasa da, piyasanın alt katmanında baskı arttığına dair sinyaller beliriyor. MOVE endeksi normal seviyelerde kalmışsa da, VIX 23.77'de warning seviyesine ulaştı (2 yılık persentil 87.6) ve dolar şoku hızlanıyor: dxy son 60 iş günde %5.1 yükseldi. İG OAS ve HY OAS spread'leri devamlı olarak persentil ucunda kalıyor; IG OAS 103 bp'de 95.2 persentilinde, HY OAS 389 bp'de 97.0 persentilinde seyrediyor.\n\nBIST/USD 213.27'de kura karşı ciddi baskı yaşıyor (22 gündür persentil 2.5'te); bu Türk varlıklarında dolar baskısının kesintisiz olduğunu gösteriyor. Dolar şoku ve spread yoğunlaşması, Türkiye'ye özgü risk priminin (CDS veri olmadığı için görülemese de) yüksek kaldığını dolaylı olarak işaret ediyor. Reel faiz kalıcı yüksekliği ve dolar dinamiğinin çakışması, borçlanma maliyetleri ve cari denge açısından izlenecek ana tehdit.\n\nİzlenecek tetikleyici: VIX'in warning seviyesini kıran davranışı, 2s10s eğrisinin (19.0 bp, persentil 1.7) invert kalıp kalmaması, ve BIST/USD'nin bu baskıyı hafifletip hafifletmeyeceği.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-21",
+    "regime_id": "calm_drift",
+    "regime_label": "Sakin seyir",
+    "highlight_ids": [
+      "ust_2y",
+      "real_10y",
+      "curve_2s10s",
+      "bist_usd"
+    ],
+    "narrative": "Piyasalar, önceki günün nötr rejiminden sakin seyire geçerek daha rahat bir ortamı yansıtıyor. VIX 20.38 ve kredi spreadleri (IG OAS 99 bp, HY OAS 371 bp) normalde seyrederken, belirgin stres faktörü bulunmuyor. Ancak bu geçiş, altında hala iki önemli baskı alanının varlığını gizliyor: 2 yılık hazine getirisi 4.81'de persentil 96.9'da yüksek kalırken, 10 yılık reel faiz 2.86 ile persentil 95.4'te stress seviyesini koruyor.\n\nSon 20 iş günü içinde 2 yılık getiri 18.0 baz puan, reel faiz ise 7.0 baz puan sıçrama göstermiş ve bu iki gösterge yeni olarak listenin başına çıkmış durumda. Aynı zamanda getiri eğrisinin düzleşmesi (2s10s spread 18.0 bp'de persentil 1.5) 14 gündür devam ediyor; bu, uzun vadeli büyüme ve enflasyon beklentilerinin baskılı olduğu anlamına geliyor. BIST'teki süregelen USD açısından zayıflık (216.45, persentil 3.7, 23 gündür listede) de Türkiye risk priminin yüksek kalması ile tutarlıdır.\n\nTürkiye perspektifinden, dolar karşısında kura gelen 1.4 puan kayıp ve hazine getirilerinin yüksek kalması, Merkez Bankası politikasındaki sıkılıkla parasal koşulların zorluğunu işaret ediyor. Uzun vadeli reel faiz baskısı, ancak kredi marjlarında rahatlamanın gelmesiyle yumuşayabilir.\n\nİzlenecek tetikleyici: 2 yılık getirinin persentilde 96 üstüne çıkıp kalması veya reel 10 yılık faizin 2.90 üzerine hızlı çıkması, rejimi yeniden stres yönüne çevirebilir; tersine, getiri eğrisinde genişleme ve BIST/USD'de iyileşme, yumuşamanın derinleştiğini gösterir.",
+    "generated_by": "llm"
   }
 ]
