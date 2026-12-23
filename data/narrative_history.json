@@ -1431,5 +1431,18 @@
     ],
     "narrative": "Piyasalar bugün sakin seyirde istikrarlı kalıyor. VIX 17.39'da, kredi spreadleri (IG OAS 97 bp, HY OAS 365 bp) normal bantlarda seyrediyor ve belirgin stres faktörü bulunmuyor. Dünden rejim değişikliği olmadı; bu geçiş üçüncü günü istikrarlı tutturuyor.\n\nAncak yüzey altında dikkat edilmesi gereken iki baskı noktası devam ediyor. 2 yılık hazine getirisi 4.81'de persentil 96.9'da yüksek kalmaya devam ediyor ve son 20 iş günü içinde 18.0 bp artış kaydetti. 10 yılık reel faiz da 2.84'te stress seviyesinde (persentil 94.8), bu da merkez bankası sıkılaştırma algısını yansıtıyor. Getiri eğrisi çarpıklığı (curve_2s10s 17.0) tarihsel olarak son derece dar kalmış durumda; bu da kısa vadeli faiz beklentilerinin uzun vadeyi bastırdığını gösteriyor.\n\nTürkiye'ye özgü risk izlenemezken, dolar/lira getiri (BIST USD) 24 gün boyunca persentil 2.5'te kalmaya devam ediyor. Bu, hem sermaye çıkış baskısını hem de reel faiz çekiciliğinin paradoksunu işaret ediyor; yüksek faiz ortamında bile lira zayıf kalıyor. BIST'teki bu esnekliğin devamı, global risk iştahı veya merkez bankası sinyal değişikliğine bağlı olabilir.\n\nIzlenecek tetikleyici: 2 yılık getirinin persentil 96.9'dan ayrılması, getiri eğrisinin normal seviyelere doğru normalleşmesi, veya dolar/lira basıncının azalması. CDS verisinin geri gelmesi Türkiye riskinin tam resmine kapı açacak.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-23",
+    "regime_id": "calm_drift",
+    "regime_label": "Sakin seyir",
+    "highlight_ids": [
+      "real_10y",
+      "curve_2s10s",
+      "ust_2y",
+      "bist_usd"
+    ],
+    "narrative": "Piyasalar bugün sakin seyirde istikrarlı kalıyor. VIX 17 seviyesinde, IG OAS 96 bp ve HY OAS 357 bp normal bantlarda seyrederken belirgin stres faktörü yok. Bu rejim dünle aynı; piyasalardaki rahatlamanın üçüncü günü oluyor.\n\nYüzey altında iki önemli baskı noktası dikkat gerektiriyor. Reel 10 yılık faiz 2.87'de persentil 95.6'da stress seviyesinde kalmaya devam ediyor ve son 20 iş günü içinde 14 bp yükselmiş. 2 yılık getiri 4.86'da persentil 99.0'da kalırken, curve'in sönüklüğü (2s10s 16 bp, persentil 1.0) uzun süredir devam ediyor. BIST dolar kurundaki ısrar (213.59, persentil 2.5, 25 gündür bu konumda) ise dış finansman maliyetlerini yüksek tutuyor.\n\nReel kısa vadeli faizlerin yüksekliği ve curve düzleşmesi, Türkiye ekonomisinde fonlama baskısına işaret ediyor. Merkez Bankası tarafından belirlenen faiz politikasının reel getirileri bu kadar yüksek tutması, ulusal borçlanma maliyetlerini baskılayabilir. BIST kurundaki istikrarlı zayıflığı ile birleşince, yerli yatırımcılar için döviz varlık çekiciliği devam etme riskini gösteriyor.\n\nÖnümüzdeki gözlem noktaları: ABD reel faiz beklentilerindeki hareket (curve açılması veya kapanması), dolar kuru zayıflaması ve Türkiye'ye özgü risk primiyle ilgili veri akışı. CDS verisi eksik olduğu için Türkiye risk primini tam ölçemiyoruz; bu gözlem kısıtlamasının açılması gerekli.",
+    "generated_by": "llm"
   }
 ]
