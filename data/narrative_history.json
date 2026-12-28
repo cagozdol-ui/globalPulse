@@ -1472,5 +1472,19 @@
     ],
     "narrative": "Piyasalar dört gün boyunca sakin seyir rejiminde istikrarlı kalıyor. VIX 15.68'de ve kredi spreadleri (IG OAS 96 bp, HY OAS 355 bp) normal bantlarda seyrediyor; genel piyasa stres göstergeleri rahatlamış durumda. Dünden rejim değişikliği olmadı ve volatilite-kredi riski dengesinin devam ettiğine işaret ediyor.\n\nYüzey altında kalıcı baskı noktaları istikrarlı biçimde varlığını koruyor. Reel 10 yılık faiz 2.86'da persentil 95.2'de stress seviyesinde kalmaya devam ediyor; bu beş gündür seyrediyor. Ayrıca ABD 2 yılık hazine 4.85'te persentil 98.1'de yüksek kalmakta ve eğri harita (2s10s) 17 bp'de son on sekiz gündür sıkışmış durumda. USDJPY iki gündür fark yapıyor; 161.8'e yükseliş (persentil 95.2, 20 iş günü değişim 1.6%) yen zayıflığını ve dolar kuvvetini gösteriyor.\n\nBIST/USD tarafında devam eden geriye çekilme seyrediyor; 214.48'de persentil 3.5'te kalmakta ve otuz gündür bu konumdaki basıncı yansıtıyor. Reel faizlerin yüksekliği ve dolar gücü, Türkiye'ye gelen dış sermayeye rüzgar ters oluyor; bu gelişmelerin finansal geçiş kanallarından ekonomiye yansıması izlenecek konudur.\n\nGelecek tetikleyici, reel faizlerin bu stress seviyesinden çıkıp çıkmaması olacak. ABD tahvil piyasasında yumuşama basısı, TL'ye yönelik spekülatif girişleri destekleyebilir; ters scenario (faizlerin daha da sıkılaşması) ise BIST/USD basıncını derinleştirebilir.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-28",
+    "regime_id": "calm_drift",
+    "regime_label": "Sakin seyir",
+    "highlight_ids": [
+      "usdjpy",
+      "curve_2s10s",
+      "ust_2y",
+      "bist_usd",
+      "real_10y"
+    ],
+    "narrative": "Piyasalar sakin seyir rejiminde istikrarlı kalıyor. VIX 15.68'de ve kredi spreadleri (IG OAS 96 bp, HY OAS 355 bp) normal bantlarda seyrediyor; genel volatilite ve kredi riski göstergeleri rahatlamış durumda. Dünle kıyaslandığında rejim değişikliği olmadı ve bu durum dördüncü günü tekrarlıyor.\n\nYüzey altında beş gösterge istikrarlı biçimde uç seviyelerde kalıyor. USD/JPY 162.66'da yen zayıflığını, ABD 2 yılı 4.85'te kısa uçtaki faiz baskısını ve curve 2s10s 17.0'da düzleşmeyi gösteriyor; bu üçü günlerdir listede yer alıyor. Reel 10 yılı 2.86'da stres seviyesinde (persentil 95.2) kalmaya devam ediyor; son dört gün böyledir. BIST/USD 214.55'te türliye'nin göreceli zayıflığını yansıtıyor ve 28 gündür bu konumda. Hiçbirinde hız uyarısı yok; bu endişelerin kademeli ve kalıcı doğasını işaret ediyor.\n\nTürkiye'ye özgü risk göstergesi (CDS) veri gelmiyor; yerel piyasa baskılarının tam boyutu izlenemiyor. BIST/USD'nin 28 gün boyunca aşırı zayıf kalması ve reel 10 yılı faizin stres alanında olması, Ankara'da kalıcı bir finans maliyesi endişesine işaret ediyor.\n\nİzlenecek tetikleyici: Reel 10 yılı faizin stres alanından çıkması, BIST/USD'nin dayanak seviyesine dönüş veya CDS serisinin yeniden akış sağlaması yönetim açısından önemli. Ayrıca curve düzleşmesinin ve USD/JPY uçluk seviyesinin kalıcılığı küresel risk ortamını belirleyecek.",
+    "generated_by": "llm"
   }
 ]
