@@ -1486,5 +1486,18 @@
     ],
     "narrative": "Piyasalar sakin seyir rejiminde istikrarlı kalıyor. VIX 15.68'de ve kredi spreadleri (IG OAS 96 bp, HY OAS 355 bp) normal bantlarda seyrediyor; genel volatilite ve kredi riski göstergeleri rahatlamış durumda. Dünle kıyaslandığında rejim değişikliği olmadı ve bu durum dördüncü günü tekrarlıyor.\n\nYüzey altında beş gösterge istikrarlı biçimde uç seviyelerde kalıyor. USD/JPY 162.66'da yen zayıflığını, ABD 2 yılı 4.85'te kısa uçtaki faiz baskısını ve curve 2s10s 17.0'da düzleşmeyi gösteriyor; bu üçü günlerdir listede yer alıyor. Reel 10 yılı 2.86'da stres seviyesinde (persentil 95.2) kalmaya devam ediyor; son dört gün böyledir. BIST/USD 214.55'te türliye'nin göreceli zayıflığını yansıtıyor ve 28 gündür bu konumda. Hiçbirinde hız uyarısı yok; bu endişelerin kademeli ve kalıcı doğasını işaret ediyor.\n\nTürkiye'ye özgü risk göstergesi (CDS) veri gelmiyor; yerel piyasa baskılarının tam boyutu izlenemiyor. BIST/USD'nin 28 gün boyunca aşırı zayıf kalması ve reel 10 yılı faizin stres alanında olması, Ankara'da kalıcı bir finans maliyesi endişesine işaret ediyor.\n\nİzlenecek tetikleyici: Reel 10 yılı faizin stres alanından çıkması, BIST/USD'nin dayanak seviyesine dönüş veya CDS serisinin yeniden akış sağlaması yönetim açısından önemli. Ayrıca curve düzleşmesinin ve USD/JPY uçluk seviyesinin kalıcılığı küresel risk ortamını belirleyecek.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-29",
+    "regime_id": "calm_drift",
+    "regime_label": "Sakin seyir",
+    "highlight_ids": [
+      "usdjpy",
+      "ust_2y",
+      "curve_2s10s",
+      "real_10y"
+    ],
+    "narrative": "Piyasalar beşinci günü sakin seyir rejimini devam ettiriyor. VIX 14.82 ve kredi spreadleri (IG OAS 96 bp, HY OAS 353 bp) normal bantta seyrederek genel stres göstergelerinin rahatlamış olduğunu doğruluyor. Rejimde değişiklik olmadı; volatilite ve kredi riski yönünden denge istikrarlı kalıyor.\n\nReel 10 yılık faiz 2.87 ile stress seviyesine dokunmaya devam ediyor (95.6 persentil). USD/JPY 162.76'da ve 2 yıllık faiz 4.85'te uzun süredir uç seviyelerde bulunuyor. Eğri 2-10 yıl yayı 19 bp ile istikrarlı biçimde düzleşmiş durumda kalıyor; bu gözlemler önceki günlerin devamını gösteriyor.\n\nTürkiye açısından izlenecek ana kanal USD/JPY'deki yen zayıflığı devam ediyor ki bu dönem için carry finansmanı baskısı yaratabilir. TL'nin 5 günlük relatif performansı (3.56) yükselişe işaret etse de, Türkiye'ye özgü risk (CDS) verisinin bulunmaması Ankara riski yönünde tam değerlendirme yapılmasını engelledi.\n\nSonraki tetikleyici: reel 10 yılık faiz seviyesinin stress bandından çıkışı veya curve yayının invertere dönmesi, ya da CDS verilerinin tekrar akışa gelmesiyle Türkiye riski priminin güncellenmeleri izlenecek noktalar olabilir.",
+    "generated_by": "llm"
   }
 ]
