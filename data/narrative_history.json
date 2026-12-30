@@ -1499,5 +1499,19 @@
     ],
     "narrative": "Piyasalar beşinci günü sakin seyir rejimini devam ettiriyor. VIX 14.82 ve kredi spreadleri (IG OAS 96 bp, HY OAS 353 bp) normal bantta seyrederek genel stres göstergelerinin rahatlamış olduğunu doğruluyor. Rejimde değişiklik olmadı; volatilite ve kredi riski yönünden denge istikrarlı kalıyor.\n\nReel 10 yılık faiz 2.87 ile stress seviyesine dokunmaya devam ediyor (95.6 persentil). USD/JPY 162.76'da ve 2 yıllık faiz 4.85'te uzun süredir uç seviyelerde bulunuyor. Eğri 2-10 yıl yayı 19 bp ile istikrarlı biçimde düzleşmiş durumda kalıyor; bu gözlemler önceki günlerin devamını gösteriyor.\n\nTürkiye açısından izlenecek ana kanal USD/JPY'deki yen zayıflığı devam ediyor ki bu dönem için carry finansmanı baskısı yaratabilir. TL'nin 5 günlük relatif performansı (3.56) yükselişe işaret etse de, Türkiye'ye özgü risk (CDS) verisinin bulunmaması Ankara riski yönünde tam değerlendirme yapılmasını engelledi.\n\nSonraki tetikleyici: reel 10 yılık faiz seviyesinin stress bandından çıkışı veya curve yayının invertere dönmesi, ya da CDS verilerinin tekrar akışa gelmesiyle Türkiye riski priminin güncellenmeleri izlenecek noktalar olabilir.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2026-12-30",
+    "regime_id": "calm_drift",
+    "regime_label": "Sakin seyir",
+    "highlight_ids": [
+      "dxy",
+      "ust_2y",
+      "usdjpy",
+      "curve_2s10s",
+      "real_10y"
+    ],
+    "narrative": "Piyasalar beşinci günü sakin seyir rejimini istikrarlı biçimde devam ettiriyor. VIX 15.43 ve kredi spreadleri (IG OAS 96 bp, HY OAS 352 bp) normal bantta seyrederek genel stres göstergelerinin rahatlamış olduğunu doğruluyor. Dünle kıyaslandığında rejimde değişiklik olmadı; volatilite ve kredi riski yönünden denge sabit kalıyor.\n\nDolar endeksi (DXY) yeni olarak persentil ucuna çıkarak 106.93'e ulaştı ve son yirmi iş günü içinde %2.0 kazanç gösteriyor. Bu hareketlilik, dolar gücünün kısa vadede arttığına işaret ediyor; ancak rejim istikrarı bozulmadı çünkü temel stres ölçütleri sağlam kalmaya devam ediyor. USD/JPY ve 2 yıllık hazine faizi gibi uzun süredir ekstrem seviyelerde olan göstergeler yüzey altında baskı noktaları oluşturmaya devam ediyor (yen zayıflığı ve kısa vadeli faiz yüksekliği kalıcı).\n\nTürkiye açısından DXY'deki güçlenme, dolar cinsinden borç servisini zorlaştırabilir ve cari hesap tarafından olumsuz yönde esneyebilir; ancak Türkiye'ye özgü risk göstergesi (CDS 5Y) veri akışında eksiktir, dolayısıyla yerelleştirilmiş değerlendirme sınırlıdır. Reel 10 yılık faiz 2.87'de stres seviyelesine yakın kalması (95.6 persentil) küresel tasarruf-yatırım dengesindeki çekişmeyi yansıtmaya devam ediyor.\n\nÖnümüzdeki gözlem noktası: DXY'nin yeni yükselişi devam edip dolar cinsinden risk varlıklarına dönem taşıp taşımayacağı; ayrıca Türkiye CDS verilerinin gelmesiyle yerel dış finansman basıncının net biçimde anlaşılabilir olması.",
+    "generated_by": "llm"
   }
 ]
