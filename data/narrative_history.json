@@ -1526,5 +1526,19 @@
     ],
     "narrative": "Piyasalar altıncı günü sakin seyir rejimini istikrarlı biçimde sürdürüyor. VIX 15.55 ve kredi spreadleri (IG OAS 96 bp, HY OAS 351 bp) normal bantta seyrederek genel stres göstergelerinin rahatlamış olduğunu doğruluyor. Dünle kıyaslandığında rejimde değişiklik olmadı; volatilite ve kredi riski yönünden denge sabit kalıyor.\n\nDolar endeksi (DXY) yeni olarak persentil ucuna çıkarak 107.08'e ulaştı ve 20 iş günü bazında %1.9 oranında güçlenerek 96.5 persentilinde yer aldı. Bu hareket son iki gündür listede olup dolar gücünün devam ettiğini işaret ediyor. USD/JPY 162.56'da altı gündür ekstrem seviyelerde kalırken yen zayıflığını yansıtıyor; UST 2Y ise 4.85'te dokuz gündür stress bölgesinde seyrediyor.\n\nReel 10 yılı 2.89'da yedi gündür yüksek persentilde (97.3) tutarken, 20 iş günü değişimi -6.0 bp ile gerilemiş görünüyor. Uzun vadeli enflasyon beklentileri (FWD 5Y5Y 2.17) ise normal bantta seyrederek merkez bankaların itibarının korunduğunu gösteriyor.\n\nTürk varlık sınıfları bağlamında izlenecek ana tetikleyici dolar endeksinin bu güçlü seyrinin TL/USD paritesi ve BIST yatırımcı girişi üzerindeki yansımasıdır. Türkiye CDS verisi eksik olduğu için yerel risk algısı tam olarak gözlenemiyor; bu veri akışının normalleşmesi önem taşıyor.",
     "generated_by": "llm"
+  },
+  {
+    "as_of": "2027-01-01",
+    "regime_id": "calm_drift",
+    "regime_label": "Sakin seyir",
+    "highlight_ids": [
+      "tr_rel_5d",
+      "usdjpy",
+      "real_10y",
+      "dxy",
+      "ust_2y"
+    ],
+    "narrative": "Piyasalar sakin seyir rejimini dokuzuncu günü istikrarlı biçimde sürdürüyor. VIX 16.82 ve kredi spreadleri (IG OAS 96 bp, HY OAS 356 bp) normal bantta seyrederek genel stres göstergelerinin kontrol altında kaldığını doğruluyor. Dünle kıyaslandığında rejimde değişiklik olmadı; volatilite ve kredi riski yönünden denge sabit kalıyor.\n\nYeni gelişme, Türkiye'nin diğer gelişen piyasalara göre 5 günlük bazda 6.96 bp gibi belirgin şekilde outperform etmesi ve bu göstergenin yüzde 98'lik persentile tırmanmasıdır. Bu, Türk varlıklarına yönelik son günlerdeki talep artışını işaret ediyor. Aynı zamanda reel 10 yılık faiz 2.9'da stres seviyesine (yüzde 97.7 persentil) oturmuş kalarak ABD uzun vadeli reel faizlerdeki yapışkanlığı sürdürüyor. Dolar endeksi 107.44'te 20 iş günü bazında yüzde 5.1'lik güçlü yükselişini devam ettirerek global döviz piyasalarında hakim konum sağlıyor.\n\nTürk piyasalarına gelen bu ilgi kanalı net olmakla birlikte ılımlı görünüyor; risk iştahı tamamen oturmuş değil, ancak Türkiye'ye yönelik seçici akın devam etmektedir. CDS verilerinin eksikliği nedeniyle Türkiye'ye özgü risk priminin guncel konumu değerlendirilemese de, relatif performans göstergesi olumlu sinyali işaret ediyor.\n\nIzlenecek tetikleyici: Türk relatif performansının bu yüksek seviyelerde tutunup tutunmayacağı ve bunun dolar gücünün ılımlama signali vermesi durumunda nasıl tepki vereceği önemlidir. Aynı zamanda reel faizlerin stres seviyesinden çıkışı veya VIX'te 20 üzerine bir çıkış rejim değişikliğini tetikleyebilir.",
+    "generated_by": "llm"
   }
 ]
